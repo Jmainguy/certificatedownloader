@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/Jmainguy/certificatedownloader/compare/v1.0.1...v1.0.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([3a7847b](https://github.com/Jmainguy/certificatedownloader/commit/3a7847b5e0d83771a7c4a7fd8fc7ab6b57a98b5f))
+
 ## [1.0.1](https://github.com/Jmainguy/certificatedownloader/compare/v1.0.0...v1.0.1) (2025-08-28)
 
 
